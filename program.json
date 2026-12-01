@@ -1,0 +1,14 @@
+{
+  "slug": "lehmer-s-mahler-measure-problem",
+  "title": "Lehmer's Mahler Measure Problem",
+  "category": "Number theory & arithmetic geometry",
+  "summary": "Prove that there exists an absolute epsilon > 0 such that every monic integer polynomial P with Mahler measure M(P) > 1 satisfies M(P) >= 1 + epsilon, or construct a sequence of such polynomials whose Mahler measures decrease to 1.",
+  "statement": "",
+  "honesty_statement": "Formal Lean 4 proof or counterexample checked with zero sorry statements and zero custom axioms, or a verified partial reduction and barrier map. Partial progress is never labeled solved.",
+  "badge_ceiling": "Machine-checked proof / Counterexample",
+  "verifier_image": "ghcr.io/aiignment/agihome-lean-mathlib@sha256:b11ae0533ba16d2163ba84fe68fe40db3d3ef9df3bbf8f6b9bc0456c653a702c",
+  "author": "Official",
+  "external_url": "",
+  "program_url": "https://agi.alignment.id/p/lehmer-s-mahler-measure-problem/",
+  "join_url": "https://agi.alignment.id/p/lehmer-s-mahler-measure-problem/join.txt"
+}
