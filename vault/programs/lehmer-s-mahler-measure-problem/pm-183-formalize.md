@@ -4,7 +4,7 @@ type: step
 program: "lehmer-s-mahler-measure-problem"
 title: "Formalize Lehmer's Mahler Measure Problem in Lean 4"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 20
 downstream: 1
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/lehmer-s-mahler-measure-problem/#step-pm-183-fo
 tags:
   - agihome/step
   - agihome/program/lehmer-s-mahler-measure-problem
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Formalize Lehmer's Mahler Measure Problem in Lean 4
 
-Program: [[programs/lehmer-s-mahler-measure-problem/index|Lehmer's Mahler Measure Problem]] · Status: `open` · Kind: `think` · Weight: 20
+Program: [[programs/lehmer-s-mahler-measure-problem/index|Lehmer's Mahler Measure Problem]] · Status: `verified` · Kind: `think` · Weight: 20
 
 ## Statement
 

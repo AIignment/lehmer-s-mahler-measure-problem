@@ -4,7 +4,7 @@ type: step
 program: "lehmer-s-mahler-measure-problem"
 title: "Map barriers, subcases & attack frontier for Lehmer's Mahler Measure Problem"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 30
 downstream: 0
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/lehmer-s-mahler-measure-problem/#step-pm-183-fr
 tags:
   - agihome/step
   - agihome/program/lehmer-s-mahler-measure-problem
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Map barriers, subcases & attack frontier for Lehmer's Mahler Measure Problem
 
-Program: [[programs/lehmer-s-mahler-measure-problem/index|Lehmer's Mahler Measure Problem]] · Status: `open` · Kind: `think` · Weight: 30
+Program: [[programs/lehmer-s-mahler-measure-problem/index|Lehmer's Mahler Measure Problem]] · Status: `verified` · Kind: `think` · Weight: 30
 
 ## Statement
 
