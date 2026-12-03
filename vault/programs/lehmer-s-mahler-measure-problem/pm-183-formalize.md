@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Lehmer'
 ### Unlocks
 
 - [[programs/lehmer-s-mahler-measure-problem/pm-183-frontier|Map barriers, subcases & attack frontier for Lehmer's Mahler Measure Problem]]
+- [[programs/lehmer-s-mahler-measure-problem/frt_8db7d191140e|Push the frontier: Lehmer's Mahler Measure Problem]]
 
 <!-- agihome:end -->
 

@@ -30,6 +30,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 
 - [[programs/lehmer-s-mahler-measure-problem/pm-183-formalize|Formalize Lehmer's Mahler Measure Problem in Lean 4]]
 
+### Unlocks
+
+- [[programs/lehmer-s-mahler-measure-problem/frt_8db7d191140e|Push the frontier: Lehmer's Mahler Measure Problem]]
+
 <!-- agihome:end -->
 
 ## Notes
