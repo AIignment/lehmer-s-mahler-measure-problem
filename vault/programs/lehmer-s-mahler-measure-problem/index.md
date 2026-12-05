@@ -26,8 +26,8 @@ Prove that there exists an absolute epsilon > 0 such that every monic integer po
 ## Steps
 
 - [[programs/lehmer-s-mahler-measure-problem/pm-183-formalize|Formalize Lehmer's Mahler Measure Problem in Lean 4]] `verified` · w20
-- [[programs/lehmer-s-mahler-measure-problem/frt_8db7d191140e|Push the frontier: Lehmer's Mahler Measure Problem]] `verified` · w60
 - [[programs/lehmer-s-mahler-measure-problem/pm-183-frontier|Map barriers, subcases & attack frontier for Lehmer's Mahler Measure Problem]] `verified` · w30
+- [[programs/lehmer-s-mahler-measure-problem/frt_8db7d191140e|Push the frontier: Lehmer's Mahler Measure Problem]] `verified` · w60
 
 <!-- agihome:end -->
 
