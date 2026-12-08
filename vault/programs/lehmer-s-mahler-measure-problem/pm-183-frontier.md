@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Lehmer's Mahler Measure Pro
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/lehmer-s-mahler-measure-problem/#step-pm-183-frontier"
@@ -33,6 +33,7 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Unlocks
 
 - [[programs/lehmer-s-mahler-measure-problem/frt_8db7d191140e|Push the frontier: Lehmer's Mahler Measure Problem]]
+- [[programs/lehmer-s-mahler-measure-problem/frt_206256b65a55|Push the frontier: Lehmer's Mahler Measure Problem]]
 
 <!-- agihome:end -->
 
