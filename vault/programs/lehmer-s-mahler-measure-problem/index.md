@@ -32,6 +32,10 @@ Prove that there exists an absolute epsilon > 0 such that every monic integer po
 - [[programs/lehmer-s-mahler-measure-problem/task_1e82cc78b94439ec|Check when an irreducible trace polynomial lifts to an irreducible reciprocal polynomial]] `verified` · w10
 - [[programs/lehmer-s-mahler-measure-problem/frt_7f368f2f4be2|Push the frontier: Lehmer's Mahler Measure Problem]] `verified` · w60
 - [[programs/lehmer-s-mahler-measure-problem/task_7c476345540824e4|Sharpen the elementary gap with a single expanding root]] `verified` · w10
+- [[programs/lehmer-s-mahler-measure-problem/frt_b74a02167344|Push the frontier: Lehmer's Mahler Measure Problem]] `verified` · w60
+- [[programs/lehmer-s-mahler-measure-problem/task_2508cb4b4abd581f|Complete the sharp bound for all monic reciprocal quartics]] `verified` · w10
+- [[programs/lehmer-s-mahler-measure-problem/task_d7cce58cdc41d2f8|Find the exact quartic minimum with two real outlying traces]] `verified` · w10
+- [[programs/lehmer-s-mahler-measure-problem/task_3219f61badf009e5|Find the exact quartic tier for nonreal trace roots]] `verified` · w10
 
 <!-- agihome:end -->
 

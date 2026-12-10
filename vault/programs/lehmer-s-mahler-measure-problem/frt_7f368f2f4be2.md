@@ -6,7 +6,7 @@ title: "Push the frontier: Lehmer's Mahler Measure Problem"
 kind: "think"
 status: "verified"
 weight: 60
-downstream: 1
+downstream: 5
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/lehmer-s-mahler-measure-problem/#step-frt_7f368f2f4be2"
@@ -37,6 +37,7 @@ Prove that there exists an absolute epsilon > 0 such that every monic integer po
 ### Unlocks
 
 - [[programs/lehmer-s-mahler-measure-problem/task_7c476345540824e4|Sharpen the elementary gap with a single expanding root]]
+- [[programs/lehmer-s-mahler-measure-problem/frt_b74a02167344|Push the frontier: Lehmer's Mahler Measure Problem]]
 
 <!-- agihome:end -->
 
